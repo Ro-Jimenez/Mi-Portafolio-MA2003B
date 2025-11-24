@@ -1,0 +1,16 @@
+Esta evaluación final requiere que consoliden y presenten los tres casos de negocio que han desarrollado durante el curso en un portfolio profesional alojado en un repositorio público de GitHub. 
+
+Este portfolio debe demostrar no solo su dominio técnico de los métodos multivariados, sino también su capacidad para comunicar hallazgos de manera profesional y documentar su trabajo siguiendo las mejores prácticas de la industria.
+
+Objetivos de Aprendizaje:
+Al completar este portfolio, demostrarán capacidad para
+
+- Integración Metodológica: Consolidar tres análisis multivariados diferentes (Factor Analysis, Discriminant Analysis, Cluster Analysis) en un portfolio coherente.
+
+- Documentación Profesional: Crear documentación técnica de nivel profesional siguiendo estándares de la industria.
+
+- Control de Versiones: Utilizar Git y GitHub de manera efectiva para gestión de proyectos de ciencia de datos.
+
+- Comunicación Ejecutiva: Presentar hallazgos técnicos complejos de manera accesible para audiencias no técnicas.
+
+- Reflexión Crítica: Evaluar críticamente su propio trabajo e identificar áreas de mejora.
